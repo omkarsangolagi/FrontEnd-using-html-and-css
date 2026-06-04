@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: black;
+  color: white;
+}
+.navbar {
+  width: 90%;
+  margin: auto;
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid gray;
+  padding-bottom: 20px;
+}
+.logo h1 {
+  color: orange;
+  text-transform: uppercase;
+  font-size: 35px;
+}
+.nav {
+  display: flex;
+  gap: 40px;
+}
+.nav a {
+  text-decoration: none;
+  color: white;
+  text-transform: capitalize;
+  font-size: 18px;
+}
+.nav a:hover {
+  color: orange;
+}
+.live {
+  width: 320px;
+  margin: 30px auto;
+  text-align: center;
+  border: 1px solid green;
+  border-radius: 30px;
+  padding: 10px;
+  color: orange;
+}
+.main {
+  text-align: center;
+  margin-top: 40px;
+}
+.main h1 {
+  font-size: 95px;
+  text-transform: capitalize;
+  font-weight: bold;
+}
+.main p {
+  font-size: 95px;
+  color: orange;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+.main2 {
+  width: 60%;
+  margin: 30px auto;
+}
+.main2 h2 {
+  color: lightgray;
+  font-size: 28px;
+  line-height: 1.6;
+  font-weight: normal;
+}
+.box1,
+.box2 {
+  display: inline-block;
+  margin: 15px;
+}
+.box1 a,.box2 a {
+  text-decoration: none;
+  color: white;
+  background-color: orange;
+  padding: 18px 40px;
+  border-radius: 40px;
+  display: inline-block;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.centre {
+  width: 90%;
+  margin: 80px auto;
+  border-top: 1px solid gray;
+  border-bottom: 1px solid gray;
+  padding: 40px 0;
+}
+.centre {
+  ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+  }
+}
+
+.centre li {
+  text-align: center;
+}
+
+.centre h1 {
+  font-size: 55px;
+}
+
+.centre p {
+  color: gray;
+  text-transform: uppercase;
+  margin-top: 10px;
+}
+
+.card {
+  width: 80%;
+  margin: 80px auto;
+  background-color: rgb(20, 20, 20);
+  border-radius: 25px;
+  text-align: center;
+  padding: 60px;
+}
+
+.card h1 {
+  font-size: 45px;
+  margin-bottom: 25px;
+}
+
+.card p {
+  width: 80%;
+  margin: auto;
+  color: lightgray;
+  font-size: 22px;
+  line-height: 1.7;
+}
+
+.card h2 {
+  background-color: orange;
+  display: inline-block;
+  margin-top: 35px;
+  padding: 18px 40px;
+  border-radius: 40px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+footer {
+  width: 90%;
+  margin: auto;
+  border-top: 1px solid gray;
+  padding: 30px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.contact p {
+  color: gray;
+}
+
+.links {
+  display: flex;
+  gap: 25px;
+}
+
+.links a {
+  color: white;
+  text-decoration: none;
+  text-transform: capitalize;
+}
+
+.links a:hover {
+  color: orange;
+}
